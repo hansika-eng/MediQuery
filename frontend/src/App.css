@@ -1,0 +1,24 @@
+
+.hero-feature-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 230px;
+  padding: 12px 16px;
+  border: 1px solid #e3e5d9;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #34443a;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 5px 16px rgba(48, 65, 48, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 640px) {
+  .hero-feature-pill {
+    padding: 9px 12px;
+    font-size: 11px;
+  }
+}
